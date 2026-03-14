@@ -1,0 +1,61 @@
+name: Feature Request
+description: Suggest a new feature or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for Synthesize? We'd love to hear it.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      description: Which part of Synthesize would this affect?
+      options:
+        - Studio (web app)
+        - CLI (synthesize command)
+        - Satellite Worker
+        - VS Code Extension
+        - New product / integration
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What would you like?
+      description: Describe the feature or improvement.
+      placeholder: "It would be great if Synthesize could..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case
+      description: Why do you need this? What problem does it solve?
+      placeholder: "I'm trying to test a complex API workflow and currently I have to..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: How important is this to you?
+      options:
+        - Nice to have
+        - Important — workaround exists
+        - Critical — blocking my work
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Have you tried any workarounds or alternatives?
+    validations:
+      required: false

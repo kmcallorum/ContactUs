@@ -1,0 +1,49 @@
+name: Support / Question
+description: Ask a question or get help with Synthesize
+title: "[Support]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Need help? Ask here and we'll get back to you.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      description: Which part of Synthesize is this about?
+      options:
+        - Studio (web app)
+        - CLI (synthesize command)
+        - Satellite Worker
+        - VS Code Extension
+        - Billing / Account
+        - General
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+      description: Describe your question or what you're trying to accomplish.
+      placeholder: "How do I set up a satellite worker behind a corporate firewall?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Any steps you've already taken or docs you've reviewed.
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else that might help us assist you — screenshots, config, error messages.
+    validations:
+      required: false

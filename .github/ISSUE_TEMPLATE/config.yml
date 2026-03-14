@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://studio.synthesize-ai.dev/tutorials
+    about: Check the tutorials and docs before opening an issue
+  - name: Synthesize Studio
+    url: https://studio.synthesize-ai.dev
+    about: Go to Synthesize Studio
